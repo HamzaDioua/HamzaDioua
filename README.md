@@ -19,4 +19,4 @@
 
 ###  Contact
 - Email: hamzadioua@gmail.com
-- LinkedIn: linkedin.com/in/hamza-dioua-70069619b
+- LinkedIn: linkedin.com/in/hamza-dioua
