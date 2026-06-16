@@ -1,22 +1,53 @@
-##  Hi, I'm Hamza Dioua
+# Hi, I'm Hamza Dioua
 
- Software Engineering Student (ENIAD)  
- Software engineer 
- Morocco | 🌍 Open to Remote Internship  
+🎓 Software Engineering Student at ENIAD
+🚀 Aspiring DevOps Engineer & Software Developer
+📍 Morocco | 🌍 Open to Remote Internship Opportunities
 
-###  Skills
-- Frontend: React, Flutter, Angular
-- Backend: Node.js, Express, .NET ,Spring Boot ,EJB
-- Databases: Oracle, MySQL ,Postgresql
-- Languages: Java, C#, Python, JavaScript, Dart
+## About Me
 
-###  Projects
--  Stock Management App (Flutter + QR Code)
--  SmartShop (E-commerce Mobile App)
--  Full Stack To-Do App (React + Node.js)
+Passionate about software engineering and DevOps practices, I have developed solid skills in application development, system administration, containerization, CI/CD, cloud computing, and infrastructure automation. I enjoy building, deploying, and maintaining scalable and reliable applications while continuously learning modern DevOps technologies.
 
- Check my repositories below 
+## Technical Skills
 
-###  Contact
-- Email: hamzadioua@gmail.com
-- LinkedIn: linkedin.com/in/hamza-dioua
+### DevOps & Cloud
+
+* Docker
+* Jenkins
+* Git & GitLab
+* CI/CD Pipelines
+* Linux Administration
+* SonarQube
+* Nexus Repository
+* Infrastructure as Code (Learning Terraform & Ansible)
+* Cloud Fundamentals
+
+### Development
+
+* Frontend: React, Angular, Flutter
+* Backend: Node.js, Express, Spring Boot, .NET, EJB
+* Databases: Oracle, MySQL, PostgreSQL
+* Languages: Java, Python, C#, JavaScript, Dart
+
+## Projects
+
+* Stock Management App (Flutter + QR Code)
+* SmartShop (E-commerce Mobile Application)
+* Full Stack To-Do App (React + Node.js)
+* CI/CD Pipeline Automation Projects
+* Dockerized Multi-Service Applications
+
+## Current Focus
+
+* DevOps Engineering
+* Cloud Computing
+* Containerization & Orchestration
+* CI/CD Automation
+* Infrastructure as Code
+
+## Contact
+
+📧 [hamzadioua@gmail.com](mailto:hamzadioua@gmail.com)
+💼 LinkedIn: linkedin.com/in/hamza-dioua
+
+⬇️ Feel free to explore my repositories and projects below.
