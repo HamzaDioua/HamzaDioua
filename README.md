@@ -36,8 +36,7 @@
 | [**MediSmart Cloud Deploy**](https://github.com/HamzaDioua/medismart-cloud-deploy) | Infrastructure GCP complète en Terraform (VPC, GKE, Cloud SQL en IP privée, Secret Manager) et CI/CD avec Workload Identity Federation (sans clé JSON) | Terraform, GKE, GitHub Actions |
 | [**Terraform Multi-Env**](https://github.com/HamzaDioua/terraform-multi-env) | Modules réutilisables GCP/AWS, remote state verrouillé, environnements dev/prod, pipeline fmt/validate/tflint/checkov | Terraform, GCS, GitHub Actions |
 | [**MediSmart**](https://github.com/HamzaDioua/MediSmart) | Plateforme de télémédecine : 43 endpoints REST, JWT/OAuth2, visioconférence LiveKit, paiement Stripe, résumé IA des analyses | Spring Boot, Angular, Flutter, PostgreSQL |
-| **[À COMPLÉTER : nom du projet Symfony]** | [Description : fonctionnalités, architecture, ce que tu as livré] | PHP, Symfony, [BDD], [Docker ?] |
-| **[À COMPLÉTER : projet C# / .NET, si tu en as un]** | [Description] | C#, .NET, [BDD] |
+| [**Projet académique**] | API CRUD | C#, .NET|
 | [**Gestion de Stock**](https://github.com/HamzaDioua/InventoryManager) | Application mobile 100 % hors ligne avec scan/génération de QR Code et alertes de stock bas | Flutter, Dart, SQLite |
 | [**Médiathèque**](https://github.com/HamzaDioua/mediatheque) | Application web de gestion de médiathèque : [À COMPLÉTER : gestion des documents/adhérents, emprunts/retours, authentification et rôles, recherche…] | PHP, Symfony [à confirmer], [BDD], [Docker ?] |
 
