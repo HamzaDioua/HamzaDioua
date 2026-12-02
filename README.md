@@ -21,7 +21,7 @@
 `Java` · `Spring Boot` · `Spring Cloud Gateway` · `Spring Security (JWT/OAuth2)` · `JPA/Hibernate` · `REST` · `gRPC` · `RabbitMQ` · `PHP / Symfony` · `C# / .NET`
 
 **🖥️ Frontend & Mobile**
-`Angular` · `TypeScript` · `Flutter` · `Dart`
+`Angular` · `TypeScript` · `Flutter` · `Dart`· `React`
 
 **🗄️ Bases de données**
 `PostgreSQL` · `MySQL` · `Liquibase`
