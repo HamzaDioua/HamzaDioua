@@ -38,7 +38,7 @@
 | [**MediSmart**](https://github.com/HamzaDioua/MediSmart) | Plateforme de télémédecine : 43 endpoints REST, JWT/OAuth2, visioconférence LiveKit, paiement Stripe, résumé IA des analyses | Spring Boot, Angular, Flutter, PostgreSQL |
 | [**Projet académique**] | API CRUD | C#, .NET|
 | [**Gestion de Stock**](https://github.com/HamzaDioua/InventoryManager) | Application mobile 100 % hors ligne avec scan/génération de QR Code et alertes de stock bas | Flutter, Dart, SQLite |
-| [**Médiathèque**](https://github.com/HamzaDioua/mediatheque) | Application web de gestion de médiathèque : [À COMPLÉTER : gestion des documents/adhérents, emprunts/retours, authentification et rôles, recherche…] | PHP, Symfony [à confirmer], [BDD], [Docker ?] |
+| [**Médiathèque**](https://github.com/HamzaDioua/mediatheque) | Application web de gestion de médiathèque| PHP, Symfony, MySql|
 
 ## Expérience
 
