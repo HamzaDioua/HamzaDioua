@@ -1,53 +1,58 @@
-# Hi, I'm Hamza Dioua
+# Hi, I'm Hamza Dioua 👋
 
-🎓 Software Engineering Student at ENIAD
-🚀 Aspiring DevOps Engineer & Software Developer
-📍 Morocco | 🌍 Open to Remote Internship Opportunities
+🎓 Élève ingénieur en Génie Informatique @ ENIAD (promo 2027)
+☁️ DevOps / Cloud Engineer · Google Cloud Associate Cloud Engineer (2026)
+☕ Développeur Java / Spring Boot · Angular · PHP/Symfony · C# / .NET
+📍 Kénitra, Maroc · 🔎 À la recherche d'un **stage PFE de 6 mois (janvier 2027)**
 
-## About Me
+## À propos
 
-Passionate about software engineering and DevOps practices, I have developed solid skills in application development, system administration, containerization, CI/CD, cloud computing, and infrastructure automation. I enjoy building, deploying, and maintaining scalable and reliable applications while continuously learning modern DevOps technologies.
+Élève ingénieur en dernière année, je construis des applications backend et je les déploie sur le cloud avec une approche DevOps : infrastructure as code, conteneurs, pipelines CI/CD et sécurité par défaut. J'ai conteneurisé et participé à la migration d'un monolithe vers 6 microservices Spring Boot chez **PREVAIA**, et déployé une plateforme complète sur **GKE** avec Terraform et GitHub Actions.
 
-## Technical Skills
+## Compétences
 
-### DevOps & Cloud
+**☁️ Cloud & Infrastructure**
+`GCP` (IAM, VPC, GKE, Cloud SQL, Cloud Storage, Artifact Registry, Secret Manager) · `Terraform` · `Linux` · `Bash`
 
-* Docker
-* Jenkins
-* Git & GitLab
-* CI/CD Pipelines
-* Linux Administration
-* SonarQube
-* Nexus Repository
-* Infrastructure as Code (Learning Terraform & Ansible)
-* Cloud Fundamentals
+**🐳 Conteneurs & CI/CD**
+`Docker` · `Docker Compose` · `Kubernetes` · `GitHub Actions` · `Workload Identity Federation` · `Git`
 
-### Development
+**⚙️ Backend**
+`Java` · `Spring Boot` · `Spring Cloud Gateway` · `Spring Security (JWT/OAuth2)` · `JPA/Hibernate` · `REST` · `gRPC` · `RabbitMQ` · `PHP / Symfony` · `C# / .NET`
 
-* Frontend: React, Angular, Flutter
-* Backend: Node.js, Express, Spring Boot, .NET, EJB
-* Databases: Oracle, MySQL, PostgreSQL
-* Languages: Java, Python, C#, JavaScript, Dart
+**🖥️ Frontend & Mobile**
+`Angular` · `TypeScript` · `Flutter` · `Dart`
 
-## Projects
+**🗄️ Bases de données**
+`PostgreSQL` · `MySQL` · `Liquibase`
 
-* Stock Management App (Flutter + QR Code)
-* SmartShop (E-commerce Mobile Application)
-* Full Stack To-Do App (React + Node.js)
-* CI/CD Pipeline Automation Projects
-* Dockerized Multi-Service Applications
+**🧰 Aussi utilisés**
+`Jenkins` · `SonarQube` · `Nexus` · `Ansible (notions)` · `Node.js` · `React`
 
-## Current Focus
+## Projets phares
 
-* DevOps Engineering
-* Cloud Computing
-* Containerization & Orchestration
-* CI/CD Automation
-* Infrastructure as Code
+| Projet | Description | Stack |
+|---|---|---|
+| [**MediSmart Cloud Deploy**](https://github.com/HamzaDioua/medismart-cloud-deploy) | Infrastructure GCP complète en Terraform (VPC, GKE, Cloud SQL en IP privée, Secret Manager) et CI/CD avec Workload Identity Federation (sans clé JSON) | Terraform, GKE, GitHub Actions |
+| [**Terraform Multi-Env**](https://github.com/HamzaDioua/terraform-multi-env) | Modules réutilisables GCP/AWS, remote state verrouillé, environnements dev/prod, pipeline fmt/validate/tflint/checkov | Terraform, GCS, GitHub Actions |
+| [**MediSmart**](https://github.com/HamzaDioua/MediSmart) | Plateforme de télémédecine : 43 endpoints REST, JWT/OAuth2, visioconférence LiveKit, paiement Stripe, résumé IA des analyses | Spring Boot, Angular, Flutter, PostgreSQL |
+| **[À COMPLÉTER : nom du projet Symfony]** | [Description : fonctionnalités, architecture, ce que tu as livré] | PHP, Symfony, [BDD], [Docker ?] |
+| **[À COMPLÉTER : projet C# / .NET, si tu en as un]** | [Description] | C#, .NET, [BDD] |
+| [**Gestion de Stock**](https://github.com/HamzaDioua/InventoryManager) | Application mobile 100 % hors ligne avec scan/génération de QR Code et alertes de stock bas | Flutter, Dart, SQLite |
+| [**Médiathèque**](https://github.com/HamzaDioua/mediatheque) | Application web de gestion de médiathèque : [À COMPLÉTER : gestion des documents/adhérents, emprunts/retours, authentification et rôles, recherche…] | PHP, Symfony [à confirmer], [BDD], [Docker ?] |
+
+## Expérience
+
+**PREVAIA, Stagiaire (juin – sept. 2026)**: migration d'un monolithe vers 6 microservices Spring Boot, communication REST/gRPC/RabbitMQ, conteneurisation Docker et pipeline CI/CD GitHub Actions.
+
+## Certifications
+
+- ☁️ Google Cloud Associate Cloud Engineer (octobre 2026)
+- 🤖 Claude Code in Action, Anthropic Academy (novembre 2026)
 
 ## Contact
 
 📧 [hamzadioua@gmail.com](mailto:hamzadioua@gmail.com)
-💼 LinkedIn: linkedin.com/in/hamza-dioua
+💼 [LinkedIn](https://linkedin.com/in/hamza-dioua) · 🌐 [hamzadioua.github.io](https://hamzadioua.github.io)
 
-⬇️ Feel free to explore my repositories and projects below.
+⬇️ Explore mes dépôts ci-dessous.
